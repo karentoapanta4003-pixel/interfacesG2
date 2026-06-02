@@ -1,0 +1,15 @@
+{% load static %}
+
+{% include 'header.html' %}
+
+<h3>LOGIN DE USUARIOS</h3>
+<form action="{% url 'login' %}" method="post" >
+    {% csrf_token %}
+    <label for="">USUARIO</label>
+    <input type="text" placeholder="ingrese usuario" name="username" required class="form-control alert danger">
+    <label for="CONTRASEÑA"></label>
+    <input type="text" placeholder="ingrese contraseña" name="password" required class="form-control alert danger">
+    <button type="submit" class="btn btn-success form-control alert" >Iniciar Sesion</button>
+</form>
+
+{% include 'footer.html' %}
